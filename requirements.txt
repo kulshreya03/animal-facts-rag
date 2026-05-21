@@ -1,0 +1,6 @@
+python-dotenv
+pymupdf
+sentence-transformers
+qdrant_client
+langchain-google-genai
+langchain
